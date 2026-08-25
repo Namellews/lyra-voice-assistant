@@ -1,0 +1,25 @@
+# Dependências do Lyra Voice Assistant
+
+# Speech-to-Text
+openai-whisper>=20231117     # Whisper (STT local)
+vosk>=0.3.45                 # Alternativa leve de STT
+sounddevice>=0.4.6           # Captura de áudio
+numpy>=1.24.0                # Processamento de áudio
+
+# Text-to-Speech
+piper-tts>=1.2.0             # TTS local neural (recomendado)
+gTTS>=2.4.0                  # TTS via Google (online)
+playsound>=1.3.0             # Reprodução de áudio
+pydub>=0.25.1                # Manipulação de áudio
+
+# Wake Word
+porcupine>=3.0.0             # Detecção de wake word (Picovoice)
+# ou
+pvporcupine>=3.0.0           # Alternativa Picovoice
+
+# API
+requests>=2.31.0             # Chamadas HTTP para a API da Lyra
+websockets>=12.0            # Suporte a WebSocket (se necessário)
+
+# Utilitários
+python-dotenv>=1.0.0         # Variáveis de ambiente
